@@ -1,0 +1,40 @@
+body {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7f6;
+}
+
+.navbar .nav-link {
+    color: rgba(255,255,255,0.85) !important;
+    font-weight: 500;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #fff !important;
+}
+
+.btn-success {
+    background-color: var(--bs-success, #1a7f4d);
+    border-color: var(--bs-success, #1a7f4d);
+}
+
+.alert-success-subtle {
+    background-color: rgba(26, 127, 77, 0.1);
+    color: #1a7f4d;
+}
+
+.border-success-subtle {
+    border-color: rgba(26, 127, 77, 0.2) !important;
+}
+
+.text-success {
+    color: #1a7f4d !important;
+}
+
+.bg-success-subtle {
+    background-color: rgba(26, 127, 77, 0.08) !important;
+}
+
+.card {
+    border-radius: 1rem;
+}

@@ -19,6 +19,9 @@
 # misc
 .DS_Store
 *.pem
+uploads/*
+!uploads/.gitkeep
+greenlife-hospital-xampp.zip
 
 # debug
 npm-debug.log*
