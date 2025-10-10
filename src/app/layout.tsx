@@ -5,8 +5,9 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Lama Dev School Management Dashboard",
-  description: "Next.js School Management System",
+  title: "Global HR Partners | Recruitment, Immigration & CAC Services",
+  description:
+    "Recruitment, talent sourcing, immigration advisory, proof of funds, and CAC registration services for growth-focused organisations.",
 };
 
 export default function RootLayout({
